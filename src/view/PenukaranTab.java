@@ -72,7 +72,7 @@ public class PenukaranTab {
         lblSisa.getStyleClass().addAll("teks-tebal", "poin-plus");
         ringkasan.getStyleClass().add("ringkasan");
 
-        VBox form = Ui.card("Tukar Poin", "Poin dikurangi dari saldo warga");
+        VBox form = Ui.card("Penukaran poin", "Poin dikurangi dari saldo warga");
         form.getChildren().addAll(
                 Ui.field("Warga", cbWarga),
                 saldo,

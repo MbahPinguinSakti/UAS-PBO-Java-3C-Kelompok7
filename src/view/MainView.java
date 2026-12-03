@@ -23,7 +23,7 @@ public class MainView {
     private final ToggleGroup navGroup = new ToggleGroup();
     private final ToggleButton navWarga = buatNavButton("👥   Data Warga");
     private final ToggleButton navPenimbangan = buatNavButton("⚖   Penimbangan");
-    private final ToggleButton navPenukaran = buatNavButton("🎁   Penukaran Poin");
+    private final ToggleButton navPenukaran = buatNavButton("🎁   TUKAR POIN");
     private final ToggleButton navRiwayat = buatNavButton("🧾   Riwayat & Resi");
 
     private final VBox navMenuBox = new VBox(6);
@@ -117,7 +117,7 @@ public class MainView {
 
         navWarga.setOnAction(e -> pindahHalaman(navWarga, wargaTab.getRoot(), "Data Warga", "Tambah, ubah, dan pantau daftar warga terdaftar"));
         navPenimbangan.setOnAction(e -> pindahHalaman(navPenimbangan, penimbanganTab.getRoot(), "Penimbangan Sampah", "Catat setoran sampah warga dan konversi otomatis ke poin"));
-        navPenukaran.setOnAction(e -> pindahHalaman(navPenukaran, penukaranTab.getRoot(), "Penukaran Poin", "Tukarkan saldo poin warga menjadi uang tunai atau sembako"));
+        navPenukaran.setOnAction(e -> pindahHalaman(navPenukaran, penukaranTab.getRoot(), "Tukar poin", "Tukarkan saldo poin warga menjadi uang tunai atau sembako"));
         navRiwayat.setOnAction(e -> pindahHalaman(navRiwayat, riwayatTab.getRoot(), "Riwayat & Cetak Resi", "Lihat seluruh log transaksi dan cetak bukti resi PDF"));
 
         navGroup.selectedToggleProperty().addListener((obs, oldT, newT) -> {
@@ -164,7 +164,7 @@ public class MainView {
     }
 
     public void bukaTabPenukaranWarga() {
-        pindahHalaman(navPenukaran, penukaranTab.getRoot(), "Penukaran Poin", "Tukarkan saldo poin Anda dengan mudah");
+        pindahHalaman(navPenukaran, penukaranTab.getRoot(), "tukar poin", "Tukarkan saldo poin Anda dengan mudah");
     }
 
     public void bukaTabRiwayatWarga() {
