@@ -10,10 +10,10 @@ public class Transaksi {
 
     public enum Tipe { SETOR, TUKAR }
 
-    private int id; // diisi repository (P10) atau AUTO_INCREMENT database (P13)
+    private int id; 
     private final String idWarga;
     private final Tipe tipe;
-    private final Sampah sampah; // null untuk TUKAR
+    private final Sampah sampah; 
     private final int poin;
     private final LocalDateTime tanggal;
 
@@ -34,7 +34,7 @@ public class Transaksi {
         return new Transaksi(idWarga, Tipe.TUKAR, null, poin, LocalDateTime.now());
     }
 
-    // --- TAMBAHAN BARU UNTUK DATABASE ---
+    // --- DATABASE ---
     public static Transaksi dariDatabase(int id, String jenis, String idWarga, 
                                          Sampah sampah, int poin, LocalDateTime tanggal) {
         // Konversi String jenis dari DB (SETOR/TUKAR) ke enum Tipe
@@ -44,7 +44,7 @@ public class Transaksi {
     }
 
     public String getJenis() {
-        return tipe.name(); // Mengembalikan String "SETOR" atau "TUKAR" untuk DAO
+        return tipe.name(); // return String "SETOR" atau "TUKAR" untuk DAO
     }
 
     public int getPoinAtauNominal() {

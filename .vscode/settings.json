@@ -1,6 +1,8 @@
 {
     "java.project.sourcePaths": ["src"],
-    "java.project.outputPath": "bank_sampah/out",
-    "java.project.referencedLibraries": ["bank_sampah/lib/**/*.jar", "/home/pinguinstar/Kuliah/smester-3/pbo/otw_uas/bank_sampah/lib/*.jar"]
+    "java.project.outputPath": "out",
+    "java.project.referencedLibraries": {
+        "include": ["javafx/lib/*.jar", "lib/*.jar"],
+        "exclude": ["lib/javafx*.jar", "lib/jfx*.jar", "lib/jdk.jsobject.jar"]
+    }
 }
-    

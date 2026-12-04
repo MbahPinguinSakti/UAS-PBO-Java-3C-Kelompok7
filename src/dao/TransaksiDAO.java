@@ -16,7 +16,7 @@ public class TransaksiDAO {
             stmt.setString(2, t.getIdWarga());
             
             if (t.getSampah() != null) {
-                stmt.setString(3, t.getSampah().getNama()); // Asumsi pakai getNama() atau getJenis() tergantung class Sampah lo
+                stmt.setString(3, t.getSampah().getNama());
                 stmt.setDouble(4, t.getSampah().getBerat());
             } else {
                 stmt.setNull(3, Types.VARCHAR);
