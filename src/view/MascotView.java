@@ -201,21 +201,21 @@ public class MascotView extends StackPane {
         shadow.setColor(Color.rgb(6, 78, 59, 0.25));
         shadow.setRadius(14);
         shadow.setOffsetY(6);
-       // karakterGroup.setEffect(shadow);
+        karakterGroup.setEffect(shadow);
 
-        //karakterGroup.getChildren().addAll(
-              // auraLuar,
-                // rambutBelakang,
-                // lenganKiri, tanganKiri,
-                // lenganKanan,
-                // badan, kerah, badge, daunBadge,
-                // leher,
-                // telingaKiri, telingaKanan,
-                // kepala,
-                // mataKiri, kilauKiri, mataKanan, kilauKanan,
-                // pipiKiri, pipiKanan, senyum,
-                // rambutDepan
-        //);
+        karakterGroup.getChildren().addAll(
+                auraLuar,
+                rambutBelakang,
+                lenganKiri, tanganKiri,
+                lenganKanan,
+                badan, kerah, badge, daunBadge,
+                leher,
+                telingaKiri, telingaKanan,
+                kepala,
+                mataKiri, kilauKiri, mataKanan, kilauKanan,
+                pipiKiri, pipiKanan, senyum,
+                rambutDepan
+        );
     }
 
     private void mulaiAnimasiHidup() {
@@ -285,4 +285,4 @@ public class MascotView extends StackPane {
 
         new ParallelTransition(fade, bounce).play();
     }
-;}
+}
