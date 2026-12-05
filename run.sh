@@ -29,4 +29,4 @@ done
 rm -rf out
 javac "${FX_COMPILE_OPTS[@]}" -cp "$CP_LIBS" -d out $(find src -name "*.java")
 mkdir -p out/view && cp src/view/*.css out/view/
-java -Dprism.verbose=true -Dprism.showdirty=true "${FX_RUN_OPTS[@]}" -cp "out${CP_LIBS:+:$CP_LIBS}" Main
+java "${FX_RUN_OPTS[@]}" -cp "out${CP_LIBS:+:$CP_LIBS}" Main
