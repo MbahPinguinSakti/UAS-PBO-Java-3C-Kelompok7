@@ -75,8 +75,8 @@ bank_sampah/
 
 ### 1. Clone Repositori
 ```bash
-git clone https://github.com/MbahPinguinSakti/bank-sampah.git
-cd bank-sampah
+git clone https://github.com/MbahPinguinSakti/UAS-PBO-Java-3C-Kelompok7.git
+cd UAS-PBO-Java-3C-Kelompok7
 ```
 
 ### 2. Siapkan Database (MariaDB / MySQL)
